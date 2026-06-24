@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Zoo</h1>
+    <P>Use JavaScript and the DQM to add animals to each cage!</P>
+
+    <!--
+    DOM Tree: zoo is the parent element node.
+    Zone divs are child element nodes. Animal names inside each spam are the text modes.
+    -->
+    <div id="zoo">
+        <div class="zone">Zone 1: <span id="zone1"></span></div>
+        <div class="zone">Zone 2: <span id="zone2"></span></div>
+        <div class="zone">Zone 3: <span id="zone3"></span></div>
+        <div class="zone">Total Animals: <span id="total"></span></div>
+    </div>
+    
+    <br>
+
+    <button onclick="openzoo()">Open the Zoo!</button>
+
+    <p id="zoo-status"></p>
+    
+    <script>
+
+        function openzoo() {
+            document.getElementById("zone1").innerHTML = "Lion";
+
+            document.getElementById("zone2").innerHTML = "Elephant";
+
+            document.getElementById("zone3").innerHTML = "Penguin";
+
+            document.getElementById("total").innerHTML = "3";
+
+            document.getElementById("zoo").style.backgroundColor = "lightgreen";
+
+            document.getElementById("zoo-status").innerHTML = document.title + " is now open!";
+        }
+    </script>
+</body>
+</html>
